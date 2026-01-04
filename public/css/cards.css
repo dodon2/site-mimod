@@ -1,0 +1,64 @@
+.mod-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 2rem;
+    width: 100%;
+}
+
+.mod-card {
+    background: #111;
+    border: 1px solid #333;
+    padding: 1.5rem;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.mod-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-neon);
+    box-shadow: 0 0 10px var(--primary-neon);
+}
+
+.mod-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 1px solid #222;
+}
+
+.mod-card h3 {
+    margin: 0 0 0.5rem 0;
+    color: var(--primary-neon);
+}
+
+.mod-card p {
+    font-size: 0.9rem;
+    color: #ccc;
+    height: 60px;
+    overflow: hidden;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.btn-download, .btn-favorite {
+    background: #222;
+    border: 1px solid #444;
+    color: white;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.btn-download:hover {
+    background: var(--primary-neon);
+    color: black;
+}
+
+.btn-favorite:hover {
+    color: #ff4444;
+}

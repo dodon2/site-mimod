@@ -1,0 +1,5 @@
+data/mods.db
+uploads/mods/*.zip
+.env
+vendor/
+*.log
